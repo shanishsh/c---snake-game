@@ -32,14 +32,21 @@ void game_structure(char arr[][25],int row,int col){
     }
 }
 
+void food(char arr[][25],int row,int col){
+    int x=getRandom();
+    int y=getRando2();
+
+    arr[x][y]='o';
+
+}
+
 
 void play(char arr[][25],int row,int col){
-    // int x=getRandom();
-    //     int y=getRando2();
     int x=5;
     int y=7;
         arr[x][y]='8';
 while(true){
+    food(arr,row,col);
     for(int i=0;i<10;i++){
         for(int j=0;j<25;j++){
             cout<<arr[i][j];
